@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "group": "DOK 1",
+    "q": "Năm 1858, liên quân Pháp – Tây Ban Nha tấn công địa điểm nào, mở đầu cuộc chiến tranh xâm lược Việt Nam?",
+    "a": [
+      "Gia Định",
+      "Đà Nẵng",
+      "Vĩnh Long",
+      "Hà Nội"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 2,
+    "group": "DOK 1",
+    "q": "Ai là người chỉ huy các lực lượng và huy động người dân địa phương chống lại quân Pháp tại Đà Nẵng vào năm 1858?",
+    "a": [
+      "Nguyễn Trung Trực",
+      "Nguyễn Tri Phương",
+      "Trương Định",
+      "Hoàng Diệu"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 3,
+    "group": "DOK 1",
+    "q": "Trong cuộc kháng chiến chống thực dân Pháp, Nguyễn Trung Trực đã đốt cháy tàu chiến nào của Pháp vào năm 1861?",
+    "a": [
+      "La Grandière",
+      "L'Espérance",
+      "Vauban",
+      "Pléget"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 4,
+    "group": "DOK 1",
+    "q": "Năm 1862, triều đại nhà Nguyễn đã ký hiệp ước nào với Pháp?",
+    "a": [
+      "Giáp Tuất",
+      "Hắc Măng (Harmand)",
+      "Nhâm Tuất",
+      "Patenôtre"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 5,
+    "group": "DOK 1",
+    "q": "Theo Hiệp ước Nhâm Tuất (1862), những tỉnh nào của Việt Nam đã bị nhượng cho Pháp?",
+    "a": [
+      "3 tỉnh miền Tây Nam Kỳ",
+      "3 tỉnh miền Đông Nam Kỳ và Côn Lôn",
+      "Toàn bộ Nam Kỳ",
+      "Gia Định và Vĩnh Long"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 6,
+    "group": "DOK 2",
+    "q": "Đầu năm 1859, do gặp bế tắc tại Đà Nẵng, quân Pháp chuyển hướng tấn công vào Gia Định vì những lí do nào?",
+    "a": [
+      "Đà Nẵng không có giá trị chiến lược đối với Pháp.",
+      "Họ thất bại trong kế hoạch \"đánh nhanh thắng nhanh\" tại Đà Nẵng và muốn chiếm lấy nguồn cung cấp lúa gạo dồi dào ở miền Nam.",
+      "Triều đình nhà Nguyễn tự nguyện nhượng Gia Định cho Pháp.",
+      "Lực lượng Anh ép buộc Pháp phải di chuyển xuống phía Nam."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 7,
+    "group": "DOK 2",
+    "q": "Sau khi chiếm được Gia Định, lực lượng Pháp đã thực hiện thay đổi chiến thuật nào vào đầu năm 1861?",
+    "a": [
+      "Họ rút hoàn toàn khỏi miền Nam Việt Nam.",
+      "Họ tập trung tấn công đồn Chí Hòa và mở rộng phạm vi chiếm đóng.",
+      "Họ chỉ tập trung vào việc chinh phục Vĩnh Long.",
+      "Họ thiết lập liên minh với Nguyễn Tri Phương."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 8,
+    "group": "DOK 2",
+    "q": "Năm 1859, mặc dù triều đình chống trả yếu ớt tại Gia Định, nhân dân địa phương đã có hành động gì để chống quân Pháp xâm lược?",
+    "a": [
+      "Họ ký kết Hiệp ước Nhâm Tuất.",
+      "Họ tự phát đứng lên chống lại quân xâm lược.",
+      "Họ đầu hàng Pháp cùng với triều đình.",
+      "Họ chạy trốn ra đảo Côn Lôn."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 9,
+    "group": "DOK 2",
+    "q": "Hệ quả lớn nào đã xảy ra sau khi đồn Chí Hòa thất thủ vào tháng 2 năm 1861?",
+    "a": [
+      "Pháp từ bỏ miền Nam Việt Nam.",
+      "Triều đình nhà Nguyễn đánh đuổi thành công quân Pháp.",
+      "Lực lượng Pháp mở rộng chiếm đóng sang ba tỉnh miền Đông Nam Kỳ.",
+      "Đà Nẵng được giải phóng ngay lập tức."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 10,
+    "group": "DOK 2",
+    "q": "Ngoài việc nhượng lại lãnh thổ, triều đình nhà Nguyễn còn phải gánh chịu nghĩa vụ tài chính nào theo Hiệp ước Nhâm Tuất năm 1862?",
+    "a": [
+      "Từ bỏ mọi quyền thu thuế tại Hà Nội.",
+      "Bồi thường một khoản tiền là 4 triệu đồng bạc cho Pháp và Tây Ban Nha.",
+      "Tài trợ cho việc đóng tàu chiến của Pháp.",
+      "Nộp cống phẩm hàng năm trực tiếp cho hoàng gia Tây Ban Nha."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 11,
+    "group": "DOK 1",
+    "q": "Thực dân Pháp bắt đầu tiến hành cuộc khai thác thuộc địa lần thứ nhất ở Việt Nam vào năm nào?",
+    "a": [
+      "1884",
+      "1897",
+      "1905",
+      "1911"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 12,
+    "group": "DOK 1",
+    "q": "Ai là người lãnh đạo phong trào Đông Du?",
+    "a": [
+      "Phan Bội Châu",
+      "Phan Châu Trinh",
+      "Nguyễn Tất Thành",
+      "Hoàng Hoa Thám"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 13,
+    "group": "DOK 1",
+    "q": "Phan Châu Trinh chủ trương thực hiện phương pháp nào để cứu nước?",
+    "a": [
+      "Tiến hành đấu tranh vũ trang",
+      "Cầu viện sự giúp đỡ từ Nhật Bản",
+      "Thực hiện cải cách đất nước",
+      "Phát động các cuộc khởi nghĩa nông dân"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 14,
+    "group": "DOK 1",
+    "q": "Nguyễn Tất Thành ra đi tìm đường cứu nước vào ngày, tháng, năm nào?",
+    "a": [
+      "Ngày 5/6/1911",
+      "Ngày 19/5/1890",
+      "Ngày 3/2/1930",
+      "Ngày 2/9/1945"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 15,
+    "group": "DOK 1",
+    "q": "Nguyễn Tất Thành ra đi tìm đường cứu nước từ địa điểm nào?",
+    "a": [
+      "Hà Nội",
+      "Bến Nhà Rồng",
+      "Huế",
+      "Nghệ An"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 16,
+    "group": "DOK 3",
+    "q": "Mục đích chủ yếu của Phan Bội Châu khi tổ chức phong trào Đông Du là gì?",
+    "a": [
+      "Yêu cầu thực dân Pháp trao thêm quyền lực cho người Việt Nam",
+      "Đưa thanh niên Việt Nam sang Nhật Bản học tập, tiếp thu kiến thức và chuẩn bị lực lượng cứu nước",
+      "Thúc đẩy sự phát triển của văn hóa Pháp tại Việt Nam",
+      "Ủng hộ và củng cố chế độ cai trị của thực dân Pháp"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 17,
+    "group": "DOK 3",
+    "q": "Sự khác biệt cơ bản giữa đường lối cứu nước của Phan Bội Châu và Phan Châu Trinh là gì?",
+    "a": [
+      "Phan Bội Châu chủ trương dựa vào sự hỗ trợ của Nhật Bản, trong khi Phan Châu Trinh đề cao cải cách đất nước.",
+      "Cả hai đều chủ trương ủng hộ chế độ cai trị của thực dân Pháp.",
+      "Phan Bội Châu chủ trương cải cách đất nước, trong khi Phan Châu Trinh chủ trương cầu viện Nhật Bản.",
+      "Cả hai đều chủ trương ngăn cản sự phát triển của nền giáo dục Việt Nam."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 18,
+    "group": "DOK 3",
+    "q": "Chính sách khai thác thuộc địa của thực dân Pháp đã tác động như thế nào đến đời sống của nhân dân Việt Nam?",
+    "a": [
+      "Cải thiện toàn diện điều kiện sống của mọi tầng lớp nhân dân.",
+      "Trao trả hoàn toàn nền độc lập cho nhân dân Việt Nam.",
+      "Gia tăng sự bóc lột, khiến đời sống của phần lớn nhân dân ngày càng khó khăn.",
+      "Xóa bỏ hoàn toàn tình trạng bất bình đẳng trong xã hội."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 19,
+    "group": "DOK 3",
+    "q": "Vì sao Nguyễn Tất Thành quyết định tìm kiếm một con đường cứu nước mới vào năm 1911?",
+    "a": [
+      "Vì Người mong muốn trở thành một quan chức trong chính quyền thực dân Pháp.",
+      "Vì Người nhận thấy những phương pháp cứu nước trước đó chưa phù hợp với tình hình cách mạng Việt Nam",
+      "Vì Người mong muốn sang Nhật Bản nghiên cứu về nông nghiệp.",
+      "Vì Người có ý định ủng hộ và duy trì chế độ cai trị của thực dân Pháp."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 20,
+    "group": "DOK 3",
+    "q": "Nhận định nào sau đây phản ánh chính xác nhất ý nghĩa của các phong trào yêu nước Việt Nam đầu thế kỷ XX?",
+    "a": [
+      "Các phong trào chứng minh rằng nhân dân Việt Nam đã chấp nhận chế độ cai trị của thực dân Pháp.",
+      "Các phong trào khẳng định chỉ có một phương pháp duy nhất có thể giải phóng dân tộc Việt Nam.",
+      "Các phong trào thể hiện sự đa dạng trong tư tưởng và phương pháp đấu tranh nhằm giành lại độc lập dân tộc.",
+      "Các phong trào đã ngay lập tức chấm dứt hoàn toàn ách thống trị của thực dân Pháp."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 21,
+    "group": "Tổng hợp",
+    "q": "Tại sao quân Pháp tấn công Đà Nẵng vào năm 1858?",
+    "a": [
+      "Để mở rộng đế quốc/thuộc địa của họ ở Việt Nam.",
+      "Để giúp Việt Nam trở thành một quốc gia độc lập.",
+      "Để hỗ trợ Triều Nguyễn.",
+      "Để phát triển giáo dục Việt Nam."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 22,
+    "group": "Tổng hợp",
+    "q": "Cuộc kháng chiến của người Việt Nam tại Đà Nẵng thể hiện điều gì?",
+    "a": [
+      "Nhân dân Việt Nam ủng hộ sự cai trị của Pháp.",
+      "Nhân dân Việt Nam quyết tâm bảo vệ tổ quốc.",
+      "Quân đội Việt Nam từ chối chiến đấu.",
+      "Quân Pháp đã dễ dàng chinh phục toàn bộ Việt Nam."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 23,
+    "group": "Tổng hợp",
+    "q": "Tại sao kế hoạch đánh nhanh thắng nhanh của Pháp nhằm chinh phục Việt Nam lại thất bại ở Đà Nẵng?",
+    "a": [
+      "Quân Pháp không có vũ khí.",
+      "Triều Nguyễn ngay lập tức đầu hàng.",
+      "Lực lượng Việt Nam kháng chiến dữ dội và sử dụng các chiến lược phòng thủ hiệu quả.",
+      "Quân Pháp quyết định rời khỏi châu Á vĩnh viễn."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 24,
+    "group": "Tổng hợp",
+    "q": "Trương Định đã đóng góp như thế nào cho cuộc kháng chiến chống Pháp?",
+    "a": [
+      "Ông khuyến khích người dân hợp tác với Pháp.",
+      "Ông lãnh đạo các lực lượng kháng chiến chống lại quân Pháp.",
+      "Ông đã ký Hiệp ước Nhâm Tuất.",
+      "Ông đã giúp quân Pháp chiếm đóng Nam Kỳ."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 25,
+    "group": "Tổng hợp",
+    "q": "Một hậu quả lớn của Hiệp ước Nhâm Tuất năm 1862 là gì?",
+    "a": [
+      "Pháp trả lại tất cả các vùng lãnh thổ đã chiếm đóng cho Việt Nam.",
+      "Việt Nam trở nên hoàn toàn độc lập.",
+      "Triều Nguyễn nhượng ba tỉnh miền Đông Nam Kỳ cho Pháp.",
+      "Quân Pháp rút khỏi Việt Nam."
+    ],
+    "correct": 2
+  },
+  {
+    "id": 26,
+    "group": "Tổng hợp",
+    "q": "Tại sao cuộc kháng chiến vẫn tiếp tục sau khi Triều Nguyễn ký các hiệp ước với Pháp?",
+    "a": [
+      "Nhiều người dân Việt Nam muốn bảo vệ độc lập của đất nước.",
+      "Quân Pháp đã dừng cuộc xâm lược.",
+      "Triều Nguyễn ra lệnh cho tất cả mọi người ủng hộ Pháp.",
+      "Việt Nam đã đánh bại hoàn toàn quân Pháp."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 27,
+    "group": "Tổng hợp",
+    "q": "Ý nghĩa của chiến thắng Cầu Giấy năm 1873 là gì?",
+    "a": [
+      "Cho thấy lực lượng Pháp có thể bị đánh bại bởi các nghĩa quân kháng chiến Việt Nam.",
+      "Chấm dứt sự mở rộng thuộc địa của Pháp ở châu Á.",
+      "Biến Pháp thành đồng minh của Việt Nam.",
+      "Buộc Triều Nguyễn phải lấy lại tất cả các vùng lãnh thổ đã mất ngay lập tức."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 28,
+    "group": "Tổng hợp",
+    "q": "Việc Pháp chiếm đóng ba tỉnh miền Tây Nam Kỳ vào năm 1867 đã ảnh hưởng đến Việt Nam như thế nào?",
+    "a": [
+      "Nó làm tăng sự kiểm soát của Pháp.",
+      "Nó khôi phục lại sự độc lập của Việt Nam.",
+      "Nó chấm dứt mọi cuộc kháng chiến ở Việt Nam.",
+      "Nó giúp Việt Nam mở rộng lãnh thổ."
+    ],
+    "correct": 0
+  },
+  {
+    "id": 29,
+    "group": "Tổng hợp",
+    "q": "Từ sự khác biệt giữa cuộc kháng chiến của nhân dân và chính sách chống Pháp của triều Nguyễn, có thể rút ra bài học lịch sử gì?",
+    "a": [
+      "Tất cả người dân Việt Nam đều đồng ý với các hiệp ước.",
+      "Nhân dân tiếp tục kháng chiến, trong khi triều đình nhượng bộ Pháp.",
+      "Nhân dân ủng hộ cuộc xâm lược của Pháp.",
+      "Triều đình luôn chiến thắng trong mọi trận chiến chống Pháp."
+    ],
+    "correct": 1
+  },
+  {
+    "id": 30,
+    "group": "Tổng hợp",
+    "q": "Kết quả chính của các hiệp ước được ký vào năm 1883 và 1884 là gì?",
+    "a": [
+      "Pháp công nhận nền độc lập hoàn toàn của Việt Nam.",
+      "Việt Nam lấy lại sáu tỉnh Nam Kỳ.",
+      "Pháp thiết lập quyền cai trị thuộc địa đối với Việt Nam.",
+      "Quân Pháp rút khỏi Đông Dương."
+    ],
+    "correct": 2
+  }
+]

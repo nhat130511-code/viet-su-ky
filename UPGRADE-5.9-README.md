@@ -1,0 +1,1 @@
+Mỗi vùng có 10 câu riêng. F hoặc U mở câu hỏi vùng hiện tại. Cổng sang vùng sau yêu cầu đủ 10 câu và điều kiện nhiệm vụ cũ. Tiến trình cũ được giữ; nếu thiếu câu ở vùng trước, khi bắt đầu sẽ trở về vùng đó.
