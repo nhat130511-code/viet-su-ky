@@ -1,0 +1,1 @@
+12.0: Y-sorting trees, houses, NPCs, player and peers. New procedural tree artwork and directional shading on existing sprites. Existing trunk collision retained. Browser testing required. Run npm start.
