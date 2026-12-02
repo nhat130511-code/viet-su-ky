@@ -1,0 +1,1 @@
+15.0: three tree variants, roof texture, sprite color enhancement, terrain palette, animated river ripples, HUD and battle panel polish. No map generation or battle logic changes. Character shapes and animation frames remain from 14.0. Browser gameplay not tested.
